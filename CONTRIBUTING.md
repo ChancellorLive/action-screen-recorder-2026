@@ -1,6 +1,6 @@
 # Action Screen Recorder
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lasgnosg.com/action-screen-recorder-2026)
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://dasolseh.com/action-screen-recorder-2026)
 > #### Archive Раsswоrd: `2026`
 
 
